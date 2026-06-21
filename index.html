@@ -347,25 +347,6 @@
             color: #059669;
         }
 
-        .card-step {
-            counter-increment: step;
-            text-align: center;
-        }
-
-        .card-step .num {
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            background: linear-gradient(135deg, #1a56db, #2563eb);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-weight: 800;
-            margin: 0 auto 0.8rem;
-            font-size: 1rem;
-            color: #fff;
-        }
-
         .form-container {
             max-width: 600px;
             margin: 0 auto;
@@ -563,28 +544,6 @@
             }
         }
 
-        .loan-list {
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            padding-left: 1.2rem;
-            line-height: 2;
-        }
-
-        .loan-list li {
-            list-style: decimal;
-        }
-
-        .doc-list {
-            color: var(--text-muted);
-            font-size: 0.85rem;
-            padding-left: 1.2rem;
-            line-height: 1.8;
-        }
-
-        .doc-list li {
-            list-style: disc;
-        }
-
         .footer {
             padding: 2.5rem 2rem 1.5rem;
             border-top: 1px solid rgba(37, 99, 235, 0.06);
@@ -699,9 +658,7 @@
         <ul class="nav-links" id="navLinks">
             <li><a href="#about">Tentang</a></li>
             <li><a href="#products">Produk</a></li>
-            <li><a href="#guide">Panduan</a></li>
             <li><a href="#report">Laporan</a></li>
-            <li><a href="#loan">KUR/KUM</a></li>
             <li><a href="#cta" class="nav-cta">Mulai</a></li>
         </ul>
         <button class="nav-toggle" id="navToggle">MENU</button>
@@ -715,8 +672,8 @@
         <p>Panduan lengkap digitalisasi pasar dari membuka rekening, menggunakan Livin' Merchant, hingga mengajukan KUR.
             Semua terintegrasi dalam satu ekosistem.</p>
         <div class="btn-group">
-            <a href="#guide" class="btn-primary">Buku Panduan</a>
-            <a href="#report" class="btn-secondary">Laporkan Kebutuhan</a>
+            <a href="#report" class="btn-primary">Laporkan Kebutuhan</a>
+            <a href="#cta" class="btn-secondary">Mulai Sekarang</a>
         </div>
     </section>
 
@@ -734,7 +691,8 @@
                     <h3>Pasar Pagi Lama</h3>
                     <p>Pasar tradisional di Jakarta Utara yang menjadi pilot project digitalisasi bersama Bank Mandiri.
                         Menghubungkan pedagang, karyawan bank, dan ekosistem pasar.</p>
-                    <span class="tag">Jl. Pintu Kecil III No. 54</span>
+                    <span class="tag">Jl. Ps. Pagi Raya No.78, RT.1/RW.2, Roa Malaka, Kec. Tambora, Kota Jakarta Barat
+                    </span>
                 </div>
                 <div class="card">
                     <h3>Program Livin' Pasar</h3>
@@ -760,98 +718,33 @@
                     <p>Aplikasi kasir digital gratis. Pencatatan penjualan, manajemen stok, penerimaan QRIS, dan
                         pencairan dana 3x sehari.</p>
                     <span class="tag">0% MDR untuk UMI</span>
+                    <br />
+                    <a href="https://www.bankmandiri.co.id/livin-merchant" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-block;margin-top:0.8rem;color:var(--primary-main);font-weight:600;text-decoration:none;font-size:0.85rem;">
+                        Pelajari Lebih Lanjut →
+                    </a>
                 </div>
                 <div class="card">
                     <h3>Livin' by Mandiri</h3>
                     <p>Super app dengan fitur lengkap: buka rekening online, transfer, investasi, dan pengajuan
                         pinjaman.</p>
-                    <span class="tag gold">35,8 Juta Pengguna</span>
+                    <span class="tag gold">Lebih dari 50 Juta Pengguna</span>
+                    <br />
+                    <a href="https://www.bankmandiri.co.id/livin" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-block;margin-top:0.8rem;color:var(--primary-main);font-weight:600;text-decoration:none;font-size:0.85rem;">
+                        Pelajari Lebih Lanjut →
+                    </a>
                 </div>
                 <div class="card">
                     <h3>Kopra by Mandiri</h3>
                     <p>Solusi cash management untuk bisnis skala besar. Mendukung bulk payment hingga 50.000 transaksi.
                     </p>
-                    <span class="tag green">Rp 22.000 Triliun Transaksi</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- GUIDE -->
-    <section class="section" id="guide">
-        <div class="container">
-            <div class="section-header">
-                <span class="badge">Buku Panduan</span>
-                <h2>Cara Menggunakan Produk <span class="accent">Mandiri</span></h2>
-                <p>Panduan langkah demi langkah untuk memulai digitalisasi usaha Anda.</p>
-            </div>
-
-            <h3 style="margin-bottom:1rem;font-size:1.2rem;color:var(--primary-main);">1. Buka Rekening Mandiri</h3>
-            <div class="grid-3" style="margin-bottom:2rem;">
-                <div class="card card-step">
-                    <span class="num">1</span>
-                    <h4>Unduh Livin' by Mandiri</h4>
-                    <p>Download aplikasi dari App Store atau Google Play. Pilih "Buka Rekening".</p>
-                </div>
-                <div class="card card-step">
-                    <span class="num">2</span>
-                    <h4>Verifikasi e-KTP</h4>
-                    <p>Siapkan e-KTP, foto dokumen, dan lakukan verifikasi wajah. Pastikan pencahayaan cukup.</p>
-                </div>
-                <div class="card card-step">
-                    <span class="num">3</span>
-                    <h4>Setor Awal &amp; Aktif</h4>
-                    <p>Setoran awal Rp100.000 termasuk kartu debit. Saldo minimum Rp25.000.</p>
-                </div>
-            </div>
-
-            <h3 style="margin-bottom:1rem;font-size:1.2rem;color:var(--yellow);">2. Daftar Livin' Merchant</h3>
-            <div class="grid-3" style="margin-bottom:2rem;">
-                <div class="card card-step">
-                    <span class="num">1</span>
-                    <h4>Pilih Daftar Livin' Merchant</h4>
-                    <p>Di aplikasi Livin' by Mandiri, pilih menu "Daftar Livin' Merchant".</p>
-                </div>
-                <div class="card card-step">
-                    <span class="num">2</span>
-                    <h4>Pilih Tipe Usaha</h4>
-                    <p>Pilih Perseorangan atau Badan Usaha. Jika sudah punya QRIS/EDC Bank Mandiri, ikuti alur khusus.
-                    </p>
-                </div>
-                <div class="card card-step">
-                    <span class="num">3</span>
-                    <h4>Input Data Usaha</h4>
-                    <p>Masukkan nomor rekening, data usaha, lokasi (pinpoint), dan foto usaha.</p>
-                </div>
-            </div>
-            <div style="text-align:center;margin-bottom:2rem;">
-                <a href="https://www.bankmandiri.co.id/livin-merchant/cara-daftar/sudah-punya-qris-atau-edc"
-                    target="_blank" class="btn-secondary" style="border-radius:60px;">Panduan Lengkap di Situs
-                    Mandiri</a>
-            </div>
-
-            <h3 style="margin-bottom:1rem;font-size:1.2rem;color:var(--primary-main);">3. Panduan Khusus</h3>
-            <div class="grid-3">
-                <div class="card">
-                    <h4>Sudah Punya QRIS/EDC Mandiri</h4>
-                    <p>Langsung daftar ulang di Livin' Merchant dengan nomor rekening yang terdaftar. Proses cepat tanpa
-                        verifikasi tambahan.</p>
-                    <a href="https://www.bankmandiri.co.id/livin-merchant/cara-daftar/sudah-punya-qris-atau-edc"
-                        target="_blank" class="tag" style="text-decoration:none;">Lihat Panduan</a>
-                </div>
-                <div class="card">
-                    <h4>Badan Usaha</h4>
-                    <p>Untuk merchant EDC Badan Usaha, daftar dengan nomor HP dan email usaha yang sudah terdaftar di
-                        Bank Mandiri.</p>
-                    <a href="https://www.bankmandiri.co.id/livin-merchant/cara-daftar/cara-daftar-bagi-badan-usaha-edc-bank-mandiri"
-                        target="_blank" class="tag" style="text-decoration:none;">Lihat Panduan</a>
-                </div>
-                <div class="card">
-                    <h4>Belum Punya Rekening Mandiri</h4>
-                    <p>Anda akan diarahkan untuk buka rekening terlebih dahulu melalui Livin' by Mandiri sebelum
-                        mendaftar Livin' Merchant.</p>
-                    <a href="https://www.bankmandiri.co.id/livin-merchant/cara-daftar/belum-punya-rekening-bank-mandiri"
-                        target="_blank" class="tag" style="text-decoration:none;">Lihat Panduan</a>
+                    <span class="tag green">Lebih dari 100 ribu pengguna</span>
+                    <br />
+                    <a href="https://koprabymandiri.com/" target="_blank" rel="noopener noreferrer"
+                        style="display:inline-block;margin-top:0.8rem;color:var(--primary-main);font-weight:600;text-decoration:none;font-size:0.85rem;">
+                        Pelajari Lebih Lanjut →
+                    </a>
                 </div>
             </div>
         </div>
@@ -917,63 +810,17 @@
         </div>
     </section>
 
-    <!-- LOAN -->
-    <section class="section" id="loan">
-        <div class="container">
-            <div class="section-header">
-                <span class="badge">Pembiayaan</span>
-                <h2>Ajukan <span class="accent">KUR / KUM</span> Mandiri</h2>
-                <p>Dapatkan akses pembiayaan usaha dengan bunga ringan. Proses cepat melalui Livin' by Mandiri atau
-                    langsung ke cabang.</p>
-            </div>
-
-            <div class="grid-2" style="margin-bottom:2rem;">
-                <div class="card">
-                    <h3>Pengajuan Online via Livin' by Mandiri</h3>
-                    <p>Untuk nasabah terpilih (whitelist), pengajuan KUR bisa dilakukan langsung di aplikasi Livin' by
-                        Mandiri.</p>
-                    <ol class="loan-list">
-                        <li>Login ke Livin' by Mandiri</li>
-                        <li>Pilih menu Pinjaman / banner KUR</li>
-                        <li>Tentukan nominal &amp; tenor</li>
-                        <li>Lengkapi data usaha &amp; unggah dokumen</li>
-                        <li>Kirim &amp; tunggu verifikasi</li>
-                    </ol>
-                    <span class="tag">Bunga mulai 0,76%</span>
-                </div>
-                <div class="card">
-                    <h3>Pengajuan Langsung ke Cabang</h3>
-                    <p>Jika belum memiliki akses online, Anda dapat mengajukan KUR/KUM langsung ke kantor cabang Bank
-                        Mandiri terdekat.</p>
-                    <h4 style="font-size:0.9rem;margin-top:0.8rem;color:var(--yellow);">Dokumen yang Disiapkan:</h4>
-                    <ul class="doc-list">
-                        <li>Fotokopi e-KTP &amp; Kartu Keluarga</li>
-                        <li>Surat Nikah / Cerai (jika ada)</li>
-                        <li>Surat Keterangan Usaha dari kelurahan</li>
-                        <li>NPWP (wajib untuk pinjaman lebih dari Rp50 juta)</li>
-                    </ul>
-                    <span class="tag gold">Datang ke cabang terdekat</span>
-                </div>
-            </div>
-
-            <div style="text-align:center;">
-                <a href="https://www.bankmandiri.co.id/" target="_blank" class="btn-primary">Kunjungi Situs Resmi
-                    Mandiri</a>
-            </div>
-        </div>
-    </section>
-
     <!-- CTA -->
-    <section class="section section-alt" id="cta" style="text-align:center;">
+    <section class="section" id="cta" style="text-align:center;background:var(--primary-surface);">
         <div class="container">
             <h2 style="font-size:clamp(1.8rem,3vw,2.4rem);font-weight:800;">Siap <span
                     class="accent">Bertransformasi</span>?</h2>
             <p style="color:var(--text-muted);max-width:560px;margin:0 auto 1.5rem;">Mulai digitalisasi usaha Anda hari
                 ini. Bergabunglah dengan ekosistem Pasar Pagi Lama x Bank Mandiri.</p>
             <div class="btn-group">
-                <a href="https://www.bankmandiri.co.id/livin-merchant" target="_blank" class="btn-primary">Download
-                    Livin' Merchant</a>
-                <a href="#guide" class="btn-secondary">Baca Panduan</a>
+                <a href="https://www.bankmandiri.co.id/livin-merchant" target="_blank" rel="noopener noreferrer"
+                    class="btn-primary">Download Livin' Merchant</a>
+                <a href="#report" class="btn-secondary">Laporkan Kebutuhan</a>
             </div>
         </div>
     </section>
@@ -984,9 +831,9 @@
             Lama</div>
         <p style="margin-bottom:0.5rem;">Berdayakan Pedagang · Digitalisasi Pasar · Ekosistem Terintegrasi</p>
         <div class="socials">
-            <a href="https://www.instagram.com/bankmandiri/" target="_blank">Instagram</a>
-            <a href="https://www.youtube.com/@BankMandiri" target="_blank">YouTube</a>
-            <a href="https://www.facebook.com/BankMandiri/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/bankmandiri/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://www.youtube.com/@BankMandiri" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.facebook.com/BankMandiri/" target="_blank" rel="noopener noreferrer">Facebook</a>
         </div>
         <p>2026 · Terhubung dengan Bank Mandiri · Pasar Pagi Lama</p>
         <p style="font-size:0.7rem;margin-top:0.3rem;color:var(--text-light);">Untuk kendala teknis: Hubungi Mandiri
@@ -995,7 +842,6 @@
 
     <!-- SCRIPT -->
     <script>
-        // ===== PASTIKAN SEMUA ELEMEN TERSEDIA SEBELUM DI AKSES =====
         document.addEventListener('DOMContentLoaded', function () {
 
             // ===== NAV TOGGLE =====
@@ -1044,10 +890,7 @@
                         keterangan: formData.get('keterangan')
                     };
 
-                    // ==== GANTI URL INI DENGAN URL APPS SCRIPT ANDA ====
-                    const endpoint = 'https://script.google.com/macros/s/AKfycbxXy_PWeLzgojUNhvCSvXYEXfQbND9KXptNURKKI7i1TrqOrAC5BkSeIWYievXkckqh/exec';
-
-                    // Gunakan URLSearchParams agar tidak ada preflight CORS
+                    const endpoint = 'https://script.google.com/macros/s/AKfycbz9nZrSlrjf70eIftj1UXBHbKphkRP9Wxd-kIoYNOqsmD9qpH0HC_sKnM5TtCxYva/exec';
                     const params = new URLSearchParams(data);
 
                     fetch(endpoint, {
@@ -1059,7 +902,6 @@
                         body: params
                     })
                         .then(() => {
-                            // mode no-cors: response opaque, anggap sukses jika tidak ada error
                             console.log('Data berhasil dikirim ke Google Apps Script');
                             showModal(true);
                             reportForm.reset();
@@ -1108,7 +950,7 @@
                 });
             }
 
-        }); // end DOMContentLoaded
+        });
     </script>
 
     <!-- MODAL -->
